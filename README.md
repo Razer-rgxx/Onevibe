@@ -4,7 +4,7 @@
 
 ## 다운로드
 
-**[원바이브 설치 파일 받기 (v1.5.4, 137MB)](https://github.com/Razer-rgxx/Onevibe/raw/main/OneVibe-Setup.exe)** → 받은 `OneVibe-Setup.exe`를 실행하세요.
+**[원바이브 설치 파일 받기 (v1.5.5, 137MB)](https://github.com/Razer-rgxx/Onevibe/raw/main/OneVibe-Setup.exe)** → 받은 `OneVibe-Setup.exe`를 실행하세요.
 
 - 파란색 "Windows의 PC 보호" 창이 뜨면 **추가 정보** → **실행**
 - 설치하면 바탕화면에 원바이브 아이콘이 생겨요. 새 버전은 기존 버전 위에 그대로 설치돼요.
